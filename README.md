@@ -1,18 +1,25 @@
-\<div align="center">
+<div align="center">
 
 # Shruti Modi
-
 ### Computer Science Engineering Student | AI • Full-Stack • Scalable Systems
 
-📍 Gujarat, India
-🎓 Nirma University (2024–2028)
-📊 CGPA: 9.15
+📍 Gujarat, India  
+🎓 Nirma University (2024–2028)  
+📊 CGPA: 9.15  
 
-\<br>
+<br>
 
-\<a href="[https://www.linkedin.com/in/shruti-modi-b96279305/](https://www.linkedin.com/in/shruti-modi-b96279305/)">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://github.com/Shruti15072006](https://github.com/Shruti15072006)">   \<img src="[https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="mailto\:shrutimodi1507\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+<a href="https://www.linkedin.com/in/shruti-modi-b96279305/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/Shruti15072006">
+  <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="mailto:shrutimodi1507@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-\</div>
+</div>
 
 ---
 
@@ -21,7 +28,6 @@
 I am a Computer Science Engineering student with a strong inclination toward **building scalable software systems** and **applying artificial intelligence to real-world use cases**.
 
 My work spans **backend development, full-stack applications, and AI-driven systems**, with a focus on:
-
 - Clean architecture
 - Performance optimization
 - Practical usability
@@ -33,29 +39,24 @@ I actively contribute to technical communities and enjoy collaborating in **agil
 ## Technical Skills
 
 ### Languages
-
 `C` `C++` `Java` `Python` `JavaScript` `TypeScript` `HTML` `CSS`
 
 ### Frameworks & Libraries
-
-`React` `Node.js` `Express.js` `Flask` `OpenCV`
+`React` `Node.js` `Express.js` `Flask` `OpenCV`  
 `NumPy` `Pandas` `Scikit-learn`
 
 ### Tools & Platforms
-
-`Git` `GitHub` `Firebase` `Postman` `VS Code`
+`Git` `GitHub` `Firebase` `Postman` `VS Code`  
 `Chrome DevTools` `Thunder Client`
 
 ### Databases
-
 `MySQL` `Oracle SQL`
 
 ### Core Concepts
-
-`Data Structures & Algorithms`
-`Object-Oriented Programming`
-`DBMS`
-`REST API Design`
+`Data Structures & Algorithms`  
+`Object-Oriented Programming`  
+`DBMS`  
+`REST API Design`  
 `Software Engineering Principles`
 
 ---
@@ -109,7 +110,7 @@ I actively contribute to technical communities and enjoy collaborating in **agil
   - Video summarization
   - Contextual question answering
 - Designed an **OpenCV-based keyframe extraction pipeline**.
-- Reduced API processing overhead by **\~30%**.
+- Reduced API processing overhead by **~30%**.
 - Implemented **multi-turn conversational interaction**.
 
 ---
@@ -117,7 +118,6 @@ I actively contribute to technical communities and enjoy collaborating in **agil
 ## Experience
 
 ### Executive Member
-
 **Computer Society of India (CSI), Nirma University**
 
 - Co-organized technical workshops and events for **200+ students**.
@@ -141,14 +141,14 @@ I actively contribute to technical communities and enjoy collaborating in **agil
 
 ## Contact
 
-📧 [shrutimodi1507@gmail.com](mailto\:shrutimodi1507@gmail.com)
-🔗 LinkedIn: [https://www.linkedin.com/in/shruti-modi-b96279305/](https://www.linkedin.com/in/shruti-modi-b96279305/)
-💻 GitHub: [https://github.com/Shruti15072006](https://github.com/Shruti15072006)
+📧 shrutimodi1507@gmail.com  
+🔗 LinkedIn: https://www.linkedin.com/in/shruti-modi-b96279305/  
+💻 GitHub: https://github.com/Shruti15072006  
 
 ---
 
-\<div align="center">
+<div align="center">
 
-*“Focused on building systems that are not just functional, but scalable and meaningful.”*
+_"Focused on building systems that are not just functional, but scalable and meaningful."_
 
-\</div>
+</div>
